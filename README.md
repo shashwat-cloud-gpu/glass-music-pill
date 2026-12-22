@@ -2,6 +2,16 @@
 
 A flat, minimal music status widget for the GNOME Shell top bar with a pop-out media card, high-DPI SVG controls, seek bar, volume slider, and inline audio output switcher.
 
+## Screenshots
+
+### Top Bar Widget
+
+![Glass Music Pill top bar widget](assets/top-bar-pill.png)
+
+### Pop-Out Media Card
+
+![Glass Music Pill media card](assets/preview.png)
+
 ## Features
 
 - **Top bar widget**: Album art thumbnail, track title and artist, and a slim 2px progress bar along the bottom edge.

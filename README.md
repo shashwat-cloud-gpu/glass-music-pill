@@ -4,13 +4,13 @@ A flat, minimal music status widget for the GNOME Shell top bar with a pop-out m
 
 ## Screenshots
 
-### Top Bar Widget
+### Top Bar Widget & Media Card
 
-![Glass Music Pill top bar widget](assets/top-bar-pill.png)
+![Glass Music Pill top bar widget and pop-out media card](assets/preview.jpg)
 
-### Pop-Out Media Card
+### Preferences
 
-![Glass Music Pill media card](assets/preview.png)
+![Glass Music Pill preferences](assets/preferences.png)
 
 ## Features
 

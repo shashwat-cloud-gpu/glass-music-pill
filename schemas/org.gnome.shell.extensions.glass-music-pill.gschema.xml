@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.glass-music-pill" path="/org/gnome/shell/extensions/glass-music-pill/">
+    <key name="panel-position" type="s">
+      <default>'left'</default>
+      <summary>Top bar position</summary>
+      <description>Where to place the widget on the top bar: left, center, or right.</description>
+    </key>
+    <key name="panel-index" type="i">
+      <default>1</default>
+      <summary>Index inside panel box</summary>
+      <description>Position index within the chosen top bar box.</description>
+    </key>
+    <key name="pill-max-width" type="i">
+      <default>250</default>
+      <range min="160" max="420"/>
+      <summary>Maximum widget width (px)</summary>
+      <description>Maximum width of the top bar music widget in pixels.</description>
+    </key>
+    <key name="show-when-idle" type="b">
+      <default>false</default>
+      <summary>Show when no media is active</summary>
+      <description>Keep a subtle idle indicator visible even when no media player is running.</description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,404 @@
+/* ============================================================================
+ * Glass Music Pill — Seamless Flat Top Bar Widget + Pop-out Media Card
+ * ============================================================================ */
+
+#panel .panel-button.glass-music-panel-button {
+    -natural-hpadding: 6px;
+    -minimum-hpadding: 4px;
+    padding: 0px;
+    margin: 0px;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+#panel .panel-button.glass-music-panel-button:hover,
+#panel .panel-button.glass-music-panel-button:active,
+#panel .panel-button.glass-music-panel-button:focus,
+#panel .panel-button.glass-music-panel-button:checked {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* ==================== FLAT SEAMLESS TOP BAR WIDGET ==================== */
+
+.glass-music-pill {
+    spacing: 2px;
+    padding: 3px 4px 1px 4px;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.glass-music-pill-row {
+    spacing: 7px;
+}
+
+/* Crisp square rounded album art photo */
+.glass-music-pill-art {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    min-height: 18px;
+    max-width: 18px;
+    max-height: 18px;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.glass-music-pill-art-fallback {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.glass-music-pill-col {
+    spacing: 3px;
+}
+
+.glass-music-pill-text {
+    spacing: 4px;
+}
+
+.glass-music-pill-title {
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.glass-music-pill-sep {
+    color: rgba(255, 255, 255, 0.40);
+    font-size: 10px;
+}
+
+.glass-music-pill-artist {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 10.5px;
+    font-weight: 500;
+}
+
+.glass-music-pill-time {
+    color: rgba(255, 255, 255, 0.48);
+    font-size: 9.5px;
+    font-weight: 600;
+    font-feature-settings: "tnum";
+    padding-left: 4px;
+}
+
+/* Clean 2px progress bar strictly BELOW the text */
+.glass-music-pill-progress-wrap {
+    height: 2px;
+    min-height: 2px;
+    background-color: rgba(255, 255, 255, 0.20);
+    border-radius: 999px;
+}
+
+.glass-music-pill-progress-fill {
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: 999px;
+}
+
+/* ==================== POPUP SHELL (NO !important — St ignores it!) ==================== */
+
+.popup-menu-boxpointer.glass-music-popup-shell,
+.glass-music-popup-shell {
+    -arrow-background-color: transparent;
+    -arrow-border-color: transparent;
+    -arrow-border-width: 0px;
+    -arrow-base: 0px;
+    -arrow-rise: 0px;
+    -arrow-border-radius: 0px;
+    -boxpointer-gap: 4px;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+.glass-music-popup-shell .popup-menu-content,
+.glass-music-popup-shell .popup-menu-box,
+.glass-music-popup-box {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 10px 32px 38px 32px;
+    margin: 0px;
+}
+
+.glass-music-menu-item,
+.glass-music-menu-item:hover,
+.glass-music-menu-item:focus,
+.glass-music-menu-item:active,
+.glass-music-menu-item:selected {
+    padding: 0px;
+    margin: 0px;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* ==================== POP-OUT MEDIA CARD ==================== */
+
+.glass-music-card {
+    width: 340px;
+    border-radius: 28px;
+    background-color: #17181b;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.42);
+}
+
+/* Full-bleed hero album art pinned to top (0, 0) */
+.glass-music-card-art-bg {
+    border-radius: 28px 28px 0 0;
+    background-color: #242529;
+    background-position: center;
+}
+
+/* Smooth fade scrim melting photo into #17181b */
+.glass-music-card-scrim-top {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(23, 24, 27, 0.0);
+    background-gradient-end: rgba(23, 24, 27, 0.85);
+}
+
+.glass-music-card-scrim-bottom {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(23, 24, 27, 0.0);
+    background-gradient-end: rgba(23, 24, 27, 1.0);
+}
+
+/* Subtle cool slate ambient sheen toward the bottom edge */
+.glass-music-card-bottom-glow {
+    border-radius: 0 0 28px 28px;
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(23, 24, 27, 1.0);
+    background-gradient-end: rgba(42, 44, 52, 0.96);
+}
+
+.glass-music-card-content {
+    padding: 16px 22px 22px 22px;
+    spacing: 0px;
+}
+
+.glass-music-card-top-row {
+    margin-bottom: 0px;
+}
+
+/* Top-right floating player badge */
+.glass-music-app-badge {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.50);
+    border: none;
+    color: #ffffff;
+    padding: 1px;
+    transition-duration: 140ms;
+}
+
+.glass-music-app-badge:hover {
+    background-color: rgba(0, 0, 0, 0.72);
+}
+
+.glass-music-app-badge-spotify {
+    width: 28px;
+    height: 28px;
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+}
+
+/* Lets album art show clearly above title */
+.glass-music-hero-spacer {
+    height: 158px;
+}
+
+/* Centered Song Title & Artist */
+.glass-music-card-title {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.2px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+    margin-bottom: 3px;
+}
+
+.glass-music-card-artist {
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 13.5px;
+    font-weight: 500;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+    margin-bottom: 18px;
+}
+
+/* ==================== GLOWING LIGHT-RAY SEEK BAR ==================== */
+
+.glass-music-seek-wrap {
+    margin-bottom: 16px;
+}
+
+.glass-seek-slider {
+    height: 24px;
+}
+
+.glass-music-time-row {
+    margin-top: 0px;
+}
+
+.glass-music-time-label {
+    color: rgba(255, 255, 255, 0.44);
+    font-size: 11px;
+    font-weight: 500;
+    font-feature-settings: "tnum";
+}
+
+/* ==================== TRANSPORT CONTROLS ==================== */
+
+.glass-music-controls-row {
+    spacing: 22px;
+    margin-bottom: 22px;
+}
+
+.glass-music-ctrl-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    color: #ffffff;
+    background-color: transparent;
+    border: none;
+    transition-duration: 130ms;
+}
+
+.glass-music-ctrl-btn:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.glass-music-ctrl-btn:active {
+    background-color: rgba(255, 255, 255, 0.20);
+}
+
+.glass-music-ctrl-plus {
+    width: 34px;
+    height: 34px;
+    border: none;
+    padding: 0px;
+}
+
+.glass-music-ctrl-plus:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.glass-music-ctrl-play {
+    width: 46px;
+    height: 46px;
+}
+
+/* ==================== VOLUME SLIDER ROW ==================== */
+
+.glass-music-vol-row {
+    spacing: 10px;
+    margin-bottom: 20px;
+}
+
+.glass-music-vol-icon-btn {
+    color: rgba(255, 255, 255, 0.56);
+    padding: 4px;
+    border-radius: 999px;
+    background-color: transparent;
+    transition-duration: 130ms;
+}
+
+.glass-music-vol-icon-btn:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.glass-vol-slider {
+    height: 18px;
+}
+
+/* ==================== MEDIA OUTPUT PILL BUTTON ==================== */
+
+.glass-music-output-wrap {
+    margin-top: 2px;
+}
+
+.glass-music-output-pill {
+    padding: 9px 20px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.11);
+    border: none;
+    color: rgba(255, 255, 255, 0.94);
+    transition-duration: 140ms;
+}
+
+.glass-music-output-pill:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.glass-music-output-pill:checked {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.glass-music-output-pill-inner {
+    spacing: 8px;
+}
+
+.glass-music-output-icon {
+    color: #ffffff;
+}
+
+.glass-music-output-label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Inline expandable output device picker */
+.glass-music-output-list {
+    margin-top: 12px;
+    padding: 6px;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    spacing: 3px;
+}
+
+.glass-music-output-item {
+    padding: 9px 12px;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, 0.86);
+    background-color: transparent;
+    transition-duration: 120ms;
+}
+
+.glass-music-output-item:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.glass-music-output-item-active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.glass-music-output-item-icon {
+    margin-right: 10px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.glass-music-output-item-label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.glass-music-output-check {
+    color: #ffffff;
+    margin-left: 8px;
+}
+
+.glass-music-output-empty {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.55);
+    padding: 8px;
+}

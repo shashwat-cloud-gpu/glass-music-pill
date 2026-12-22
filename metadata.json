@@ -1,0 +1,12 @@
+{
+  "name": "Glass Music Pill",
+  "description": "Seamless flat music status bar for the GNOME top bar with album art, title, artist, bottom progress bar, high-DPI SVG controls, seek bar, volume slider, and audio output switcher.",
+  "uuid": "glass-music-pill@shashwat-cloud-gpu.github.io",
+  "url": "https://github.com/shashwat-cloud-gpu/glass-music-pill",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.glass-music-pill",
+  "version": 1,
+  "version-name": "1.0.0"
+}
